@@ -1,0 +1,43 @@
+LAB 14 — AI CONTENT GENERATION PROMPTS
+Project: Saffron & Stone — Restaurant Menu & Information Portal
+Design direction: Modern and professional
+
+PROMPT 1 — BUSINESS / BRAND IDENTITY
+Create a fictional restaurant brand for a modern, welcoming restaurant in Karachi, Pakistan.
+The brand should feel warm, contemporary, premium but approachable. Provide a restaurant
+name, short brand story, tagline, audience, tone of voice, and a small color palette.
+Avoid claiming that the fictional restaurant is a real business.
+
+PROMPT 2 — WEBSITE SECTION HEADINGS AND BODY CONTENT
+Write concise, polished website copy for a fictional restaurant called Saffron & Stone.
+Create content for a hero section, restaurant story, dining experience, visit invitation,
+contact introduction, and footer. Use warm hospitality language and clear calls to action.
+Keep paragraphs short and suitable for a responsive one-page website.
+
+PROMPT 3 — MENU / PRODUCT DESCRIPTIONS
+Generate six appealing sample menu items for a modern restaurant: two small plates,
+two main courses, and two desserts. For each item provide a creative name, a one-sentence
+description, and a plausible sample price in Pakistani rupees. Mark prices and menu items
+as illustrative sample content rather than verified restaurant offerings.
+
+PROMPT 4 — CONTACT INFORMATION
+Generate placeholder contact content for a fictional restaurant website in Karachi:
+a general neighborhood location, opening hours, and a clearly fictional email address.
+Do not invent a real phone number or imply that the restaurant has a verified address.
+Clearly label contact details as placeholders to be replaced before a real launch.
+
+PROMPT 5 — WEBSITE DESIGN AND ACCESSIBILITY
+Suggest a modern restaurant website design using semantic HTML5, a responsive CSS layout,
+accessible navigation, readable typography, clear color contrast, descriptive image alt text,
+and a contact form with client-side validation. Keep the interface elegant and easy to use.
+
+PROMPT 6 — JAVASCRIPT INTERACTION
+Write beginner-friendly vanilla JavaScript for a restaurant website. Include a mobile navigation
+toggle, menu category filtering, contact form validation, useful feedback messages, and
+comments explaining DOM selection and event listeners. Do not claim that a static demo form
+sends data to a server.
+
+NOTE
+AI-generated content has been edited and integrated into the project. Replace fictional
+brand details, sample prices, placeholder contact details, and demo imagery before using
+the website for a real restaurant.

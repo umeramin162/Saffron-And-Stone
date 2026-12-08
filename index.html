@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover handcrafted food, warm hospitality, and seasonal favorites at Saffron & Stone in Karachi.">
+  <meta name="theme-color" content="#17251f">
+  <title>Saffron & Stone | Modern Dining in Karachi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Internal CSS: page-specific styling for the announcement strip. */
+    .announcement { background: #d9a85f; color: #17251f; text-align: center; padding: 9px 16px; font-size: .82rem; font-weight: 700; letter-spacing: .04em; }
+    .announcement a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+  </style>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement">A little something special: complimentary dessert with dinner for two this week.</div>
+
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="Saffron and Stone home">
+        <span class="brand-mark">S<span>&</span>S</span>
+        <span class="brand-name">SAFFRON <small>& STONE</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primaryNav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="primary-nav" id="primaryNav" aria-label="Main navigation">
+        <a href="#story">Our story</a>
+        <a href="#menu">Menu</a>
+        <a href="#experience">The experience</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-cta" href="#contact">Book a table <span>↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-shade"></div>
+      <div class="container hero-content">
+        <p class="eyebrow light">GOOD FOOD. GOOD COMPANY.</p>
+        <h1>A table worth<br><em>gathering around.</em></h1>
+        <p class="hero-copy">Seasonal ingredients, thoughtful cooking, and the kind of hospitality that makes you stay a little longer.</p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#menu">Explore the menu <span>→</span></a>
+          <a class="text-link light-link" href="#story">Get to know us <span>↘</span></a>
+        </div>
+        <div class="hero-note"><span class="note-line"></span> A fresh take on modern dining in Karachi</div>
+      </div>
+      <div class="hero-side-label">SAFFRON & STONE · KARACHI</div>
+    </section>
+
+    <section class="intro section-pad" id="story">
+      <div class="container intro-grid">
+        <div class="intro-visual">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1000&q=85" alt="Beautifully arranged fine dining table in a warm restaurant">
+          <div class="image-caption"><span>01 / 03</span> Made with care, served with heart.</div>
+        </div>
+        <div class="intro-copy">
+          <p class="eyebrow">A PLACE TO SLOW DOWN</p>
+          <h2>Rooted in flavor.<br><em>Made for sharing.</em></h2>
+          <p class="body-copy">At Saffron & Stone, we believe the best moments happen around a table. Our kitchen brings together familiar comfort and a little culinary curiosity, using fresh ingredients and honest techniques.</p>
+          <p class="body-copy">Come for a quick lunch, make an evening of dinner, or bring your favorite people together. There is always room for one more.</p>
+          <a class="text-link dark-link" href="#experience">Discover our approach <span>→</span></a>
+          <div class="signature">With warmth, <strong>The S&S team</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-section section-pad" id="menu">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow light">FROM OUR KITCHEN</p><h2>Good things<br><em>on the menu.</em></h2></div>
+          <p class="section-intro">A few guest favorites, prepared fresh and made to be enjoyed. Browse by course and find your next favorite.</p>
+        </div>
+        <div class="menu-filters" role="group" aria-label="Filter menu items">
+          <button class="filter-btn active" data-filter="all" aria-pressed="true">All favorites</button>
+          <button class="filter-btn" data-filter="small-plates" aria-pressed="false">Small plates</button>
+          <button class="filter-btn" data-filter="mains" aria-pressed="false">Mains</button>
+          <button class="filter-btn" data-filter="desserts" aria-pressed="false">Desserts</button>
+        </div>
+        <div class="menu-grid" id="menuGrid">
+          <article class="menu-card" data-category="small-plates">
+            <div class="dish-image dish-one"><span class="dish-tag">A guest favorite</span></div>
+            <div class="dish-details"><div><h3>Charred Garden Salad</h3><p>Seasonal greens, grilled peach, whipped feta, toasted seeds.</p></div><strong>Rs. 1,250</strong></div>
+          </article>
+          <article class="menu-card" data-category="small-plates">
+            <div class="dish-image dish-two"></div>
+            <div class="dish-details"><div><h3>Crispy Saffron Prawns</h3><p>Golden prawns, citrus aioli, fresh herbs, a hint of chili.</p></div><strong>Rs. 1,850</strong></div>
+          </article>
+          <article class="menu-card" data-category="mains">
+            <div class="dish-image dish-three"><span class="dish-tag">Chef's pick</span></div>
+            <div class="dish-details"><div><h3>Stone-Baked Chicken</h3><p>Herb-marinated chicken, roasted vegetables, lemon jus.</p></div><strong>Rs. 2,450</strong></div>
+          </article>
+          <article class="menu-card" data-category="mains">
+            <div class="dish-image dish-four"></div>
+            <div class="dish-details"><div><h3>Wild Mushroom Pasta</h3><p>Hand-finished pasta, forest mushrooms, parmesan, thyme.</p></div><strong>Rs. 2,100</strong></div>
+          </article>
+          <article class="menu-card" data-category="desserts">
+            <div class="dish-image dish-five"></div>
+            <div class="dish-details"><div><h3>Silky Chocolate Tart</h3><p>Dark chocolate ganache, sea salt, vanilla cream.</p></div><strong>Rs. 950</strong></div>
+          </article>
+          <article class="menu-card" data-category="desserts">
+            <div class="dish-image dish-six"></div>
+            <div class="dish-details"><div><h3>Rose & Pistachio Kulfi</h3><p>House-made kulfi, rose syrup, crushed pistachio.</p></div><strong>Rs. 850</strong></div>
+          </article>
+        </div>
+        <p class="menu-disclaimer">Menu and prices are sample content for this student project and may be updated.</p>
+      </div>
+    </section>
+
+    <section class="experience section-pad" id="experience">
+      <div class="container experience-grid">
+        <div class="experience-copy">
+          <p class="eyebrow">MORE THAN A MEAL</p>
+          <h2>Come as you are.<br><em>Leave a little happier.</em></h2>
+          <p class="body-copy">Whether it is a slow weekend brunch, a weekday catch-up, or a celebration worth remembering, our team is here to make it feel effortless.</p>
+          <div class="feature-list">
+            <div class="feature"><span class="feature-number">01</span><div><h3>Thoughtful ingredients</h3><p>Fresh produce and carefully chosen ingredients guide every plate.</p></div></div>
+            <div class="feature"><span class="feature-number">02</span><div><h3>Warm hospitality</h3><p>Attentive, relaxed service that lets you enjoy the moment.</p></div></div>
+            <div class="feature"><span class="feature-number">03</span><div><h3>Room for everyone</h3><p>A welcoming setting for everyday meals and special occasions.</p></div></div>
+          </div>
+        </div>
+        <div class="experience-photo">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=85" alt="Warm, inviting restaurant interior with tables ready for guests">
+          <div class="photo-stamp"><span>GATHER</span><strong>Eat well.<br>Feel good.</strong><span>REPEAT</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="visit-band">
+      <div class="container visit-content">
+        <div><p class="eyebrow light">YOUR TABLE IS WAITING</p><h2>Make time for<br><em>something delicious.</em></h2></div>
+        <a class="button button-outline" href="#contact">Plan your visit <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="contact-section section-pad" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <p class="eyebrow">SAY HELLO</p>
+          <h2>Let's make it<br><em>a date.</em></h2>
+          <p class="body-copy">Have a question, planning a gathering, or simply want to say hello? Send us a note and our team will be happy to help.</p>
+          <div class="contact-detail"><span class="detail-icon">⌖</span><div><strong>Find us</strong><p>Clifton, Karachi, Pakistan<br><small>Sample location — replace with your real address.</small></p></div></div>
+          <div class="contact-detail"><span class="detail-icon">◷</span><div><strong>Opening hours</strong><p>Monday – Sunday<br>12:00 PM – 11:00 PM</p></div></div>
+          <div class="contact-detail"><span class="detail-icon">✉</span><div><strong>Email</strong><p>hello@saffronandstone.example</p></div></div>
+        </div>
+        <form class="contact-form" id="contactForm" novalidate>
+          <h3>Send us a message</h3>
+          <p class="form-intro">Fields marked with * are required.</p>
+          <div class="form-row">
+            <label for="fullName">Your name *</label>
+            <input type="text" id="fullName" name="fullName" placeholder="e.g. Ayesha Khan" required minlength="2">
+            <small class="error-message" id="nameError"></small>
+          </div>
+          <div class="form-row">
+            <label for="email">Email address *</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            <small class="error-message" id="emailError"></small>
+          </div>
+          <div class="form-row">
+            <label for="subject">What is this about?</label>
+            <select id="subject" name="subject">
+              <option value="General enquiry">General enquiry</option>
+              <option value="Table reservation">Table reservation</option>
+              <option value="Private event">Private event</option>
+              <option value="Feedback">Feedback</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="message">Your message *</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell us a little about it..." required minlength="10"></textarea>
+            <small class="error-message" id="messageError"></small>
+          </div>
+          <button class="button button-dark submit-button" type="submit">Send message <span>→</span></button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          <p class="form-note">Demo form: messages are validated in your browser and are not sent to a server.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <a class="brand footer-brand" href="#top"><span class="brand-mark">S<span>&</span>S</span><span class="brand-name">SAFFRON <small>& STONE</small></span></a>
+      <p>Good food brings us together.<br>Let's make more moments around the table.</p>
+      <a class="back-top" href="#top">Back to top ↑</a>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> Saffron & Stone. Student project concept.</span><span>Made with care in Karachi.</span></div>
+  </footer>
+</body>
+</html>
